@@ -1,0 +1,14 @@
+python3 -IBS submission/verify.py
+Ratio leaves, maximum depth: 28 5
+Frequency leaves, maximum depth: 88 4
+Minimum gain rounded down at 1e-6: 4763041
+Maximum coupling charge rounded up at 1e-6: 1498097
+Certified J >= 119/25
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -IB submission/audit.py
+Positive-axis root counts: 56 all zero; minimum numerical spherical sum: 4.76305761
+Complex determinant and site action: 2048 cases; reversed conjugate sign detected
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -IB submission/search.py
+Candidate leaves: 28 maximum depth: 5
+SHA-256 of candidate and supplied weights: 91eaddfdc9942cb0908fe833ad4c563224ede89be783c0920c6e0169fd20032d
